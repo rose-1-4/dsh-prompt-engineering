@@ -1,0 +1,9 @@
+# 市场条目：放进 awesome-dsh-plugin 仓库的 data/plugins/ 下，文件名 <owner>__dsh-prompt-engineering.yml
+# 提交前把 <owner> 换成你的 GitHub 用户名；不要保留注释行。
+url: https://github.com/<owner>/dsh-prompt-engineering
+name: <owner>/dsh-prompt-engineering
+category: ui
+description:
+  en: Prompt-engineering skill plus a one-click optimizer button in the composer. Six-step rewrite pipeline, 12 thinking frameworks with misuse guards, six-section template, validity criteria and four-metric ELO evaluation.
+  zh: 提示词工程技能 + 输入框一键优化按钮：六步流水线、12 条思维框架（含禁用场景）、六段式模板、三判据与四指标 ELO 评测。
+icon: https://raw.githubusercontent.com/<owner>/dsh-prompt-engineering/main/assets/icon.png
