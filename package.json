@@ -1,0 +1,46 @@
+{
+  "name": "dsh-prompt-engineering-button",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 插件：输入框右侧的一键提示词优化按钮，按六步流水线改写草稿，结果先预览再替换。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./dist/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "dist",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rose-1-4/dsh-prompt-engineering.git"
+  },
+  "homepage": "https://github.com/rose-1-4/dsh-prompt-engineering",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "prompt-engineering",
+    "prompt-optimizer"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [],
+      "immediately": true
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
