@@ -1,0 +1,4 @@
+# Layer contributed when a profile lists this bundle.
+- insert:
+    - id: prompt-engineering-button
+      name: 'dsh-prompt-engineering-button'
